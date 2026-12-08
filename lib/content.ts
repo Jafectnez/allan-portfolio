@@ -19,8 +19,8 @@ export const profile = {
   headline: ["I build the platform,", "not just the screens."],
   intro:
     "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends. I've led the technical planning of a greenfield platform from first commit to a team of eight.",
-  linkedin: "#",
-  github: "#",
+  linkedin: "https://www.linkedin.com/in/jafect-martinez/",
+  github: "https://github.com/jafectnez",
   languages: "Spanish (native) · English (C1)",
 };
 
@@ -37,10 +37,10 @@ export const cases: CaseStudy[] = [
     period: "2021–2023",
     title: "Leading a greenfield platform from architecture to team",
     summary:
-      "Took the technical lead on a new platform: designed the AWS microservices architecture, built the main GraphQL backend, configured three frontends and three backends, and trained the developers who joined.",
+      "Led the technical design of a fully interconnected platform for handling student tests, plus the app students use to solve them. Built on an AWS architecture that handles authentication, database and background processing, and integrated with the company's proctoring service. Set up three frontends and three backends and trained the eight developers who joined.",
     role: "Lead developer, technical design with PM/PO",
     stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
-    outcome: "[ADD: performance or cost result]",
+    outcome: "Tests, student app and proctoring working as one connected platform",
     imageLabel: "Architecture diagram",
   },
   {
@@ -57,12 +57,12 @@ export const cases: CaseStudy[] = [
   {
     id: "03",
     period: "2024–2026",
-    title: "Collapsing old JS microservices into one typed REST API",
+    title: "Taking a platform from 15-second loads to under one second",
     summary:
-      "Migrated a set of legacy JavaScript microservices into a single Next.js + TypeScript REST API on Firestore, then kept it running and built reporting views on top of the migrated data.",
+      "On a platform migrated from legacy JavaScript microservices to a Next.js + TypeScript REST API on Firestore, I removed unused cloud services and optimized 30+ endpoints. The app now loads in under a second instead of 15, which made room for new heavy features without hurting performance.",
     role: "Full stack consultant",
     stack: "Next.js · TypeScript · Firestore",
-    outcome: "[ADD: services retired / time saved]",
+    outcome: "Load time from 15s to under 1s · 30+ endpoints optimized",
     imageLabel: "Before / after diagram",
   },
   {
