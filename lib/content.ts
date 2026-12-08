@@ -1,0 +1,98 @@
+export type CaseStudy = {
+  id: string;
+  period: string;
+  title: string;
+  summary: string;
+  role: string;
+  stack: string;
+  outcome: string;
+  /** Replace with a real diagram in /public and set `image` when ready. */
+  imageLabel: string;
+  image?: string;
+};
+
+export const profile = {
+  name: "Allan Martínez",
+  title: "full stack",
+  email: "Jafectnez@gmail.com",
+  location: "Based in Honduras · UTC−6 · Remote",
+  headline: ["I build the platform,", "not just the screens."],
+  intro:
+    "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends. I've led the technical planning of a greenfield platform from first commit to a team of eight.",
+  linkedin: "#",
+  github: "#",
+  languages: "Spanish (native) · English (C1)",
+};
+
+export const stats = [
+  { value: "6", label: "Years shipping" },
+  { value: "100+", label: "Features designed & shipped" },
+  { value: "6", label: "Projects set up from zero" },
+  { value: "8", label: "Developers onboarded" },
+];
+
+export const cases: CaseStudy[] = [
+  {
+    id: "01",
+    period: "2021–2023",
+    title: "Leading a greenfield platform from architecture to team",
+    summary:
+      "Took the technical lead on a new platform: designed the AWS microservices architecture, built the main GraphQL backend, configured three frontends and three backends, and trained the developers who joined.",
+    role: "Lead developer, technical design with PM/PO",
+    stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
+    outcome: "[ADD: performance or cost result]",
+    imageLabel: "Architecture diagram",
+  },
+  {
+    id: "02",
+    period: "Apr 2024 – Oct 2026",
+    title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
+    summary:
+      "Joined a multi-functional team on a mature product. Put automated end-to-end tests around the critical flows, cleared 100+ maintenance tasks across the SQL, GraphQL and JavaScript layers, and turned full Figma designs into pixel-matched components, using Claude Code to generate the boilerplate.",
+    role: "Mid-level software engineer, Full-Stack Labs",
+    stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
+    outcome: "10+ views under automated tests · 100+ tasks completed",
+    imageLabel: "Test flow / Figma-to-code",
+  },
+  {
+    id: "03",
+    period: "2024–2026",
+    title: "Collapsing old JS microservices into one typed REST API",
+    summary:
+      "Migrated a set of legacy JavaScript microservices into a single Next.js + TypeScript REST API on Firestore, then kept it running and built reporting views on top of the migrated data.",
+    role: "Full stack consultant",
+    stack: "Next.js · TypeScript · Firestore",
+    outcome: "[ADD: services retired / time saved]",
+    imageLabel: "Before / after diagram",
+  },
+  {
+    id: "04",
+    period: "2019–2021",
+    title: "Refactoring a legacy AngularJS platform end to end",
+    summary:
+      "Moved the frontend from AngularJS to Angular and the backend from JavaScript to TypeScript, then fixed performance with GCP microservices and Python background jobs for real-time behaviour.",
+    role: "Angular developer",
+    stack: "Angular · TypeScript · Node.js · Python · GCP · Firestore",
+    outcome: "20+ features made real-time; 50+ features shipped",
+    imageLabel: "Migration map",
+  },
+];
+
+export const experience = [
+  { when: "Apr 2024 — Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
+  { when: "2024 — 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
+  { when: "2021 — 2023", role: "Full Stack Developer", company: "Sumadi" },
+  { when: "2019 — 2021", role: "Angular Developer", company: "Laureate International Universities" },
+];
+
+export const skills = [
+  "TypeScript",
+  "Next.js",
+  "Node.js",
+  "GraphQL",
+  "SQL / PostgreSQL",
+  "Python",
+  "AWS",
+  "Google Cloud",
+  "Claude Code",
+];
