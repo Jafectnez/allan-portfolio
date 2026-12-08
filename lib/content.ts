@@ -41,7 +41,8 @@ export const cases: CaseStudy[] = [
     role: "Lead developer, technical design with PM/PO",
     stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
     outcome: "Tests, student app and proctoring working as one connected platform",
-    imageLabel: "Architecture diagram",
+    imageLabel: "Generic architecture illustration",
+    image: "/diagrams/case-01.svg",
   },
   {
     id: "02",

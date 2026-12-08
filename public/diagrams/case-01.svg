@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+<title id="t">Case 01 architecture</title>
+<desc id="d">An admin panel and a consumer app each have their own API. Both APIs use cloud authentication, a database and serverless functions. An optional external service sits between the two frontends. Generic illustration.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#121212"/></marker>
+<style>
+.m{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+.s{font-family:Inter,system-ui,sans-serif}
+</style>
+</defs>
+<rect width="800" height="600" fill="#F3F3F0"/>
+<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">CASE 01 — PLATFORM OVERVIEW</text>
+<text class="m" x="32" y="580" font-size="11" fill="#5C5C57">Generic illustration, not a specific client system.</text>
+
+<rect x="540" y="76" width="232" height="448" fill="none" stroke="#5C5C57" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="m" x="552" y="98" font-size="12" fill="#5C5C57">AWS</text>
+
+<rect x="32" y="110" width="200" height="80" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="132" y="146" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Admin panel</text>
+<text class="m" x="132" y="168" font-size="11" text-anchor="middle" fill="#5C5C57">back office</text>
+
+<rect x="32" y="410" width="200" height="80" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="132" y="446" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Consumer app</text>
+<text class="m" x="132" y="468" font-size="11" text-anchor="middle" fill="#5C5C57">end users</text>
+
+<rect x="32" y="250" width="200" height="100" fill="none" stroke="#1F45E6" stroke-width="2" stroke-dasharray="6 5"/>
+<text class="s" x="132" y="296" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">External service</text>
+<text class="m" x="132" y="318" font-size="11" text-anchor="middle" fill="#1F45E6">optional layer</text>
+<path d="M132 190V250M132 350V410" stroke="#1F45E6" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+
+<rect x="300" y="110" width="200" height="80" fill="#121212"/>
+<text class="s" x="400" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#F3F3F0">Admin API</text>
+<text class="m" x="400" y="168" font-size="11" text-anchor="middle" fill="#CFCFC9">Node.js · TypeScript</text>
+<rect x="300" y="410" width="200" height="80" fill="#121212"/>
+<text class="s" x="400" y="446" font-size="17" font-weight="700" text-anchor="middle" fill="#F3F3F0">Consumer API</text>
+<text class="m" x="400" y="468" font-size="11" text-anchor="middle" fill="#CFCFC9">Node.js · TypeScript</text>
+
+<rect x="560" y="115" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="156" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Authentication</text>
+<rect x="560" y="265" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="306" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Database</text>
+<rect x="560" y="415" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="456" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Lambda functions</text>
+
+<g stroke="#121212" stroke-width="1.5" fill="none">
+<path d="M232 150H298" marker-end="url(#a)"/>
+<path d="M232 450H298" marker-end="url(#a)"/>
+<path d="M500 150H520M500 450H520M520 150V450"/>
+<path d="M520 150H558" marker-end="url(#a)"/>
+<path d="M520 300H558" marker-end="url(#a)"/>
+<path d="M520 450H558" marker-end="url(#a)"/>
+</g>
+</svg>
