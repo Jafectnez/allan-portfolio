@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="es" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+<title id="t">Antes y después del caso 03</title>
+<desc id="d">Dos barras verticales. Antes: más de 10 segundos de carga, JavaScript puro, más microservicios de los necesarios y mucha deuda técnica. Después: menos de 1 segundo, TypeScript sobre Next.js con una API REST limpia y mantenible. Ilustración genérica.</desc>
+<defs>
+<style>
+.m{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+.d{font-family:'Archivo',Impact,'Arial Narrow',sans-serif;font-weight:800}
+</style>
+</defs>
+<rect width="800" height="600" fill="#F3F3F0"/>
+<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">CASO 03 — ANTES / DESPUÉS · TIEMPO DE CARGA</text>
+
+<text class="m" x="240" y="108" font-size="12" text-anchor="middle" fill="#5C5C57">ANTES</text>
+<text class="m" x="560" y="108" font-size="12" text-anchor="middle" fill="#1F45E6">DESPUÉS</text>
+
+<path d="M320 130H640" stroke="#5C5C57" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="160" y="130" width="160" height="310" fill="#121212"/>
+<text class="d" x="240" y="200" font-size="52" text-anchor="middle" fill="#F3F3F0">&gt;10s</text>
+
+<rect x="480" y="412" width="160" height="28" fill="#1F45E6"/>
+<text class="d" x="560" y="396" font-size="52" text-anchor="middle" fill="#121212">&lt;1s</text>
+
+<path d="M64 440H736" stroke="#121212" stroke-width="1.5"/>
+
+<text class="m" x="240" y="476" font-size="14" text-anchor="middle" fill="#121212">JavaScript puro</text>
+<text class="m" x="240" y="500" font-size="14" text-anchor="middle" fill="#121212">Más microservicios de los necesarios</text>
+<text class="m" x="240" y="524" font-size="14" text-anchor="middle" fill="#121212">Mucha deuda técnica</text>
+
+<text class="m" x="560" y="476" font-size="14" text-anchor="middle" fill="#121212">TypeScript sobre Next.js</text>
+<text class="m" x="560" y="500" font-size="14" text-anchor="middle" fill="#121212">API REST limpia</text>
+<text class="m" x="560" y="524" font-size="14" text-anchor="middle" fill="#121212">Más fácil de mantener</text>
+
+<text class="m" x="32" y="586" font-size="11" fill="#5C5C57">Ilustración genérica, no es un sistema de un cliente específico.</text>
+</svg>

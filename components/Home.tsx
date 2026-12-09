@@ -1,17 +1,29 @@
 import Image from "next/image";
-import { cases, experience, profile, skills, stats } from "@/lib/content";
+import Link from "next/link";
+import { content, type Lang } from "@/lib/content";
 
-export default function Home() {
+export default function Home({ lang }: { lang: Lang }) {
+  const { ui, profile, stats, cases, experience, skills } = content[lang];
+
   return (
     <div className="wrap">
       <header className="header mono">
         <div className="brand">
           {profile.name} <span>/ {profile.title}</span>
         </div>
-        <nav className="nav" aria-label="Main">
-          <a href="#work">01 Work</a>
-          <a href="#experience">02 Experience</a>
-          <a href="#contact">03 Contact</a>
+        <nav className="nav" aria-label={ui.mainNav}>
+          <a href="#work">{ui.nav.work}</a>
+          <a href="#experience">{ui.nav.experience}</a>
+          <a href="#contact">{ui.nav.contact}</a>
+          <Link
+            className="lang"
+            href={ui.switchLang.href}
+            hrefLang={ui.switchLang.lang}
+            lang={ui.switchLang.lang}
+            aria-label={ui.switchLang.label}
+          >
+            {ui.switchLang.text}
+          </Link>
         </nav>
       </header>
 
@@ -27,7 +39,7 @@ export default function Home() {
             <p className="intro">{profile.intro}</p>
             <div className="actions mono">
               <a className="btn btn-primary" href="#work">
-                Read the case studies →
+                {ui.readCases}
               </a>
               <a className="btn" href={`mailto:${profile.email}`}>
                 {profile.email}
@@ -37,7 +49,7 @@ export default function Home() {
           <figure className="portrait">
             <Image
               src="/profile.jpg"
-              alt={`Portrait of ${profile.name}`}
+              alt={`${ui.portraitAlt} ${profile.name}`}
               width={960}
               height={1200}
               sizes="(max-width: 900px) 100vw, 320px"
@@ -46,7 +58,7 @@ export default function Home() {
           </figure>
         </section>
 
-        <section className="stats" aria-label="Highlights">
+        <section className="stats" aria-label={ui.highlights}>
           {stats.map((s) => (
             <div className="stat" key={s.label}>
               <div className="stat-value">{s.value}</div>
@@ -57,23 +69,23 @@ export default function Home() {
 
         <section id="work" className="section">
           <div className="section-head">
-            <h2 className="display">Selected work</h2>
-            <div className="note mono">Client work is private — these are write-ups, not code.</div>
+            <h2 className="display">{ui.selectedWork}</h2>
+            <div className="note mono">{ui.workNote}</div>
           </div>
           {cases.map((c) => (
             <article className="case" key={c.id}>
               <div>
                 <div className="case-tag mono">
-                  Case {c.id} — {c.period}
+                  {ui.caseLabel} {c.id} — {c.period}
                 </div>
                 <h3>{c.title}</h3>
                 <p>{c.summary}</p>
                 <dl className="spec">
-                  <dt className="mono">Role</dt>
+                  <dt className="mono">{ui.roleLabel}</dt>
                   <dd>{c.role}</dd>
-                  <dt className="mono">Stack</dt>
+                  <dt className="mono">{ui.stackLabel}</dt>
                   <dd>{c.stack}</dd>
-                  <dt className="mono">Outcome</dt>
+                  <dt className="mono">{ui.outcomeLabel}</dt>
                   <dd>{c.outcome}</dd>
                 </dl>
               </div>
@@ -86,7 +98,7 @@ export default function Home() {
 
         <section id="experience" className="section">
           <h2 className="display" style={{ marginBottom: 40 }}>
-            Experience
+            {ui.experience}
           </h2>
           <div className="rows">
             {experience.map((e) => (
@@ -106,9 +118,9 @@ export default function Home() {
       </main>
 
       <footer id="contact" className="contact">
-        <div className="eyebrow mono">03 — Contact</div>
+        <div className="eyebrow mono">{ui.contactLabel}</div>
         <a className="cta display" href={`mailto:${profile.email}`}>
-          Let&apos;s build something →
+          {ui.cta}
         </a>
         <div className="foot mono">
           <span>{profile.email}</span>

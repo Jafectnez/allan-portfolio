@@ -1,3 +1,5 @@
+export type Lang = "en" | "es";
+
 export type CaseStudy = {
   id: string;
   period: string;
@@ -6,97 +8,262 @@ export type CaseStudy = {
   role: string;
   stack: string;
   outcome: string;
-  /** Replace with a real diagram in /public and set `image` when ready. */
   imageLabel: string;
   image?: string;
 };
 
-export const profile = {
-  name: "Allan Martínez",
-  title: "Full Stack Developer",
-  email: "Jafectnez@gmail.com",
-  location: "Based in Honduras · UTC−6 · Remote",
-  headline: ["I build the platform,", "not just the screens."],
-  intro:
-    "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a team of eight.",
-  linkedin: "https://www.linkedin.com/in/jafect-martinez/",
-  github: "https://github.com/jafectnez",
-  languages: "Spanish (native) · English (C1)",
+export type Content = {
+  meta: { title: string; description: string };
+  ui: {
+    mainNav: string;
+    nav: { work: string; experience: string; contact: string };
+    switchLang: { text: string; href: string; lang: Lang; label: string };
+    readCases: string;
+    highlights: string;
+    selectedWork: string;
+    workNote: string;
+    caseLabel: string;
+    roleLabel: string;
+    stackLabel: string;
+    outcomeLabel: string;
+    experience: string;
+    contactLabel: string;
+    cta: string;
+    portraitAlt: string;
+  };
+  profile: {
+    name: string;
+    title: string;
+    email: string;
+    location: string;
+    headline: [string, string];
+    intro: string;
+    linkedin: string;
+    github: string;
+    languages: string;
+  };
+  stats: { value: string; label: string }[];
+  cases: CaseStudy[];
+  experience: { when: string; role: string; company: string }[];
+  skills: string[];
 };
 
-export const stats = [
-  { value: "6", label: "Years shipping" },
-  { value: "<1s", label: "Load time, down from 10s+" },
-  { value: "100+", label: "Features designed & shipped" },
-  { value: "8", label: "Developers onboarded" },
-];
+const shared = {
+  name: "Allan Martinez",
+  email: "Jafectnez@gmail.com",
+  linkedin: "https://www.linkedin.com/in/jafect-martinez/",
+  github: "https://github.com/jafectnez",
+  skills: [
+    "TypeScript",
+    "Next.js",
+    "Node.js",
+    "GraphQL",
+    "SQL / PostgreSQL",
+    "Python",
+    "AWS",
+    "Google Cloud",
+    "Claude Code",
+  ],
+};
 
-export const cases: CaseStudy[] = [
-  {
-    id: "01",
-    period: "Nov 2021 – Oct 2023",
-    title: "Leading a greenfield platform from architecture to team",
-    summary:
-      "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
-    role: "Lead Developer, Technical Design with PM/PO",
-    stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
-    outcome: "Admin panel, consumer app and external service working as one connected platform",
-    imageLabel: "Generic architecture illustration",
-    image: "/diagrams/case-01.svg",
+const en: Content = {
+  meta: {
+    title: `${shared.name} — Full Stack Developer`,
+    description:
+      "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends.",
   },
-  {
-    id: "02",
-    period: "Apr 2024 – Oct 2026",
-    title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
-    summary:
-      "Joined a multi-functional team on a mature product. Put automated end-to-end tests around the critical flows, cleared 100+ maintenance tasks across the SQL, GraphQL and JavaScript layers, and turned full Figma designs into pixel-matched components, using Claude Code to generate the boilerplate.",
-    role: "Mid-Level Software Engineer, Full-Stack Labs",
-    stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
-    outcome: "10+ views under automated tests · 100+ tasks completed",
-    imageLabel: "Generic workflow illustration",
-    image: "/diagrams/case-02.svg",
+  ui: {
+    mainNav: "Main",
+    nav: { work: "01 Work", experience: "02 Experience", contact: "03 Contact" },
+    switchLang: { text: "ES", href: "/es", lang: "es", label: "Ver en español" },
+    readCases: "Read the case studies →",
+    highlights: "Highlights",
+    selectedWork: "Selected work",
+    workNote: "Client work is private — these are write-ups, not code.",
+    caseLabel: "Case",
+    roleLabel: "Role",
+    stackLabel: "Stack",
+    outcomeLabel: "Outcome",
+    experience: "Experience",
+    contactLabel: "03 — Contact",
+    cta: "Let's build something →",
+    portraitAlt: "Portrait of",
   },
-  {
-    id: "03",
-    period: "Feb 2024 – Jan 2026",
-    title: "Taking a platform from 10+ second loads to under one second",
-    summary:
-      "Took a legacy platform built on vanilla JavaScript, with more microservices than it needed and a lot of technical debt, and moved it to TypeScript on Next.js with a cleaner, more maintainable REST API on Firestore. Removed unused cloud services and optimized 30+ endpoints, taking load times from over 10 seconds to under 1, which made room for new heavy features without hurting performance.",
-    role: "Full Stack Consultant",
-    stack: "Next.js · TypeScript · Firestore",
-    outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
-    imageLabel: "Generic before and after illustration",
-    image: "/diagrams/case-03.svg",
+  profile: {
+    name: shared.name,
+    title: "Full Stack Developer",
+    email: shared.email,
+    location: "Based in Honduras · UTC−6 · Remote",
+    headline: ["I build the platform,", "not just the screens."],
+    intro:
+      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a team of eight.",
+    linkedin: shared.linkedin,
+    github: shared.github,
+    languages: "Spanish (native) · English (C1)",
   },
-  {
-    id: "04",
-    period: "Oct 2019 – Sep 2021",
-    title: "Upgrading a legacy AngularJS platform and making courses real-time",
-    summary:
-      "Upgraded a legacy platform from AngularJS to Angular 10 on the frontend and from JavaScript to TypeScript on the backend. Then used Firebase Cloud Functions and Firebase Realtime Database to add real-time behavior to courses offered to the platform's users, so they could track their progress and earn badges and certificates along the way.",
-    role: "Angular Developer",
-    stack: "Angular 10 · TypeScript · Node.js · Firebase · Python · GCP",
-    outcome: "20+ features made real-time; 50+ features shipped",
-    imageLabel: "Generic upgrade and real-time illustration",
-    image: "/diagrams/case-04.svg",
-  },
-];
+  stats: [
+    { value: "6", label: "Years shipping" },
+    { value: "<1s", label: "Load time, down from 10s+" },
+    { value: "100+", label: "Features designed & shipped" },
+    { value: "8", label: "Developers onboarded" },
+  ],
+  cases: [
+    {
+      id: "01",
+      period: "Nov 2021 – Oct 2023",
+      title: "Leading a greenfield platform from architecture to team",
+      summary:
+        "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
+      role: "Lead Developer, Technical Design with PM/PO",
+      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
+      outcome: "Admin panel, consumer app and external service working as one connected platform",
+      imageLabel: "Generic architecture illustration",
+      image: "/diagrams/case-01.svg",
+    },
+    {
+      id: "02",
+      period: "Apr 2024 – Oct 2026",
+      title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
+      summary:
+        "Joined a multi-functional team on a mature product. Put automated end-to-end tests around the critical flows, cleared 100+ maintenance tasks across the SQL, GraphQL and JavaScript layers, and turned full Figma designs into pixel-matched components, using Claude Code to generate the boilerplate.",
+      role: "Mid-Level Software Engineer, Full-Stack Labs",
+      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
+      outcome: "10+ views under automated tests · 100+ tasks completed",
+      imageLabel: "Generic workflow illustration",
+      image: "/diagrams/case-02.svg",
+    },
+    {
+      id: "03",
+      period: "Feb 2024 – Jan 2026",
+      title: "Taking a platform from 10+ second loads to under one second",
+      summary:
+        "Took a legacy platform built on vanilla JavaScript, with more microservices than it needed and a lot of technical debt, and moved it to TypeScript on Next.js with a cleaner, more maintainable REST API on Firestore. Removed unused cloud services and optimized 30+ endpoints, taking load times from over 10 seconds to under 1, which made room for new heavy features without hurting performance.",
+      role: "Full Stack Consultant",
+      stack: "Next.js · TypeScript · Firestore",
+      outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
+      imageLabel: "Generic before and after illustration",
+      image: "/diagrams/case-03.svg",
+    },
+    {
+      id: "04",
+      period: "Oct 2019 – Sep 2021",
+      title: "Upgrading a legacy AngularJS platform and making courses real-time",
+      summary:
+        "Upgraded a legacy platform from AngularJS to Angular 10 on the frontend and from JavaScript to TypeScript on the backend. Then used Firebase Cloud Functions and Firebase Realtime Database to add real-time behavior to courses offered to the platform's users, so they could track their progress and earn badges and certificates along the way.",
+      role: "Angular Developer",
+      stack: "Angular 10 · TypeScript · Node.js · Firebase · Python · GCP",
+      outcome: "20+ features made real-time; 50+ features shipped",
+      imageLabel: "Generic upgrade and real-time illustration",
+      image: "/diagrams/case-04.svg",
+    },
+  ],
+  experience: [
+    { when: "Apr 2024 — Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
+    { when: "Feb 2024 — Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
+    { when: "Nov 2021 — Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
+    { when: "Oct 2019 — Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
+  ],
+  skills: shared.skills,
+};
 
-export const experience = [
-  { when: "Apr 2024 — Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
-  { when: "Feb 2024 — Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
-  { when: "Nov 2021 — Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
-  { when: "Oct 2019 — Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
-];
+const es: Content = {
+  meta: {
+    title: `${shared.name} — Desarrollador Full Stack`,
+    description:
+      "Desarrollador full stack con 6 años de experiencia en sistemas heredados, backends de varios servicios y micro frontends.",
+  },
+  ui: {
+    mainNav: "Principal",
+    nav: { work: "01 Trabajo", experience: "02 Experiencia", contact: "03 Contacto" },
+    switchLang: { text: "EN", href: "/", lang: "en", label: "View in English" },
+    readCases: "Leer los casos →",
+    highlights: "Destacados",
+    selectedWork: "Trabajo seleccionado",
+    workNote: "El trabajo para clientes es privado: son reseñas, no código.",
+    caseLabel: "Caso",
+    roleLabel: "Rol",
+    stackLabel: "Stack",
+    outcomeLabel: "Resultado",
+    experience: "Experiencia",
+    contactLabel: "03 — Contacto",
+    cta: "Construyamos algo →",
+    portraitAlt: "Retrato de",
+  },
+  profile: {
+    name: shared.name,
+    title: "Desarrollador Full Stack",
+    email: shared.email,
+    location: "Desde Honduras · UTC−6 · Remoto",
+    headline: ["Construyo la plataforma,", "no solo las pantallas."],
+    intro:
+      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta un equipo de ocho.",
+    linkedin: shared.linkedin,
+    github: shared.github,
+    languages: "Español (nativo) · Inglés (C1)",
+  },
+  stats: [
+    { value: "6", label: "Años entregando" },
+    { value: "<1s", label: "Tiempo de carga, antes 10s+" },
+    { value: "100+", label: "Funciones diseñadas y entregadas" },
+    { value: "8", label: "Desarrolladores capacitados" },
+  ],
+  cases: [
+    {
+      id: "01",
+      period: "Nov 2021 – Oct 2023",
+      title: "Liderando una plataforma desde cero: de la arquitectura al equipo",
+      summary:
+        "Lideré el diseño técnico de una plataforma totalmente interconectada, formada por dos frontends y dos APIs: un panel de administración para gestionar contenido y una app de consumo para usarlo, cada uno con su propia API. Ambas corren sobre infraestructura AWS para autenticación, base de datos y procesamiento en segundo plano, y se integran con un servicio externo como capa opcional. Capacité a los ocho desarrolladores que se unieron.",
+      role: "Desarrollador Líder, Diseño Técnico con PM/PO",
+      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
+      outcome: "Panel de administración, app de consumo y servicio externo funcionando como una sola plataforma conectada",
+      imageLabel: "Ilustración genérica de arquitectura",
+      image: "/diagrams/case-01-es.svg",
+    },
+    {
+      id: "02",
+      period: "Abr 2024 – Oct 2026",
+      title: "Mantener un producto grande confiable: pruebas, correcciones y UI 1:1",
+      summary:
+        "Me uní a un equipo multifuncional en un producto maduro. Puse pruebas automatizadas de extremo a extremo alrededor de los flujos críticos, resolví más de 100 tareas de mantenimiento en las capas de SQL, GraphQL y JavaScript, y convertí diseños completos de Figma en componentes idénticos al diseño, usando Claude Code para generar el código base.",
+      role: "Ingeniero de Software Mid-Level, Full-Stack Labs",
+      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
+      outcome: "10+ vistas con pruebas automatizadas · 100+ tareas completadas",
+      imageLabel: "Ilustración genérica del flujo de trabajo",
+      image: "/diagrams/case-02-es.svg",
+    },
+    {
+      id: "03",
+      period: "Feb 2024 – Ene 2026",
+      title: "Llevando una plataforma de más de 10 segundos de carga a menos de uno",
+      summary:
+        "Tomé una plataforma heredada en JavaScript puro, con más microservicios de los necesarios y mucha deuda técnica, y la llevé a TypeScript sobre Next.js con una API REST más limpia y mantenible sobre Firestore. Eliminé servicios en la nube sin uso y optimicé más de 30 endpoints, bajando los tiempos de carga de más de 10 segundos a menos de 1, lo que abrió espacio para nuevas funciones pesadas sin afectar el rendimiento.",
+      role: "Consultor Full Stack",
+      stack: "Next.js · TypeScript · Firestore",
+      outcome: "Carga de más de 10s a menos de 1s · 30+ endpoints optimizados",
+      imageLabel: "Ilustración genérica de antes y después",
+      image: "/diagrams/case-03-es.svg",
+    },
+    {
+      id: "04",
+      period: "Oct 2019 – Sep 2021",
+      title: "Actualizando una plataforma AngularJS heredada y llevando los cursos a tiempo real",
+      summary:
+        "Actualicé una plataforma heredada de AngularJS a Angular 10 en el frontend y de JavaScript a TypeScript en el backend. Luego usé Firebase Cloud Functions y Firebase Realtime Database para dar comportamiento en tiempo real a los cursos de los usuarios de la plataforma, para que pudieran seguir su progreso y ganar insignias y certificados en el camino.",
+      role: "Desarrollador Angular",
+      stack: "Angular 10 · TypeScript · Node.js · Firebase · Python · GCP",
+      outcome: "20+ funciones en tiempo real; 50+ funciones entregadas",
+      imageLabel: "Ilustración genérica de actualización y tiempo real",
+      image: "/diagrams/case-04-es.svg",
+    },
+  ],
+  experience: [
+    { when: "Abr 2024 — Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
+    { when: "Feb 2024 — Ene 2026", role: "Consultor Full Stack", company: "Abstract Development Studio" },
+    { when: "Nov 2021 — Oct 2023", role: "Desarrollador Full Stack", company: "Sumadi" },
+    { when: "Oct 2019 — Sep 2021", role: "Desarrollador Angular", company: "Laureate International Universities" },
+  ],
+  skills: shared.skills,
+};
 
-export const skills = [
-  "TypeScript",
-  "Next.js",
-  "Node.js",
-  "GraphQL",
-  "SQL / PostgreSQL",
-  "Python",
-  "AWS",
-  "Google Cloud",
-  "Claude Code",
-];
+export const content: Record<Lang, Content> = { en, es };
