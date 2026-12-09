@@ -37,7 +37,7 @@ export const cases: CaseStudy[] = [
     period: "2021–2023",
     title: "Leading a greenfield platform from architecture to team",
     summary:
-      "Led the technical design of a fully interconnected platform: an admin panel to manage content and a consumer app to use it, each with its own API. Built on an AWS architecture that handles authentication, database and background processing, and integrated with an external service as an optional layer. Set up three frontends and three backends and trained the eight developers who joined.",
+      "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
     role: "Lead developer, technical design with PM/PO",
     stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
     outcome: "Admin panel, consumer app and external service working as one connected platform",
