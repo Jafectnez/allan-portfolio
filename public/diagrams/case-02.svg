@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+<title id="t">Case 02 workflow</title>
+<desc id="d">Workflow from a Figma design, to Claude Code scaffolding, to components matching the design one to one, to shipping through a CD pipeline with teammate reviews, QA and production. A separate parallel track covers test automation. Generic illustration.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#121212"/></marker>
+<style>
+.m{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+.s{font-family:Inter,system-ui,sans-serif}
+.d{font-family:'Archivo',Impact,'Arial Narrow',sans-serif;font-weight:800}
+</style>
+</defs>
+<rect width="800" height="600" fill="#F3F3F0"/>
+<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">CASE 02 — FROM DESIGN TO PRODUCTION</text>
+<text class="d" x="32" y="146" font-size="48" fill="#1F45E6">01</text>
+<rect x="130" y="84" width="400" height="96" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="154" y="118" font-size="20" font-weight="700" fill="#121212">Design</text>
+<text class="m" x="154" y="142" font-size="13" fill="#5C5C57">Complete Figma design</text>
+<path d="M330 180V212" stroke="#121212" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text class="d" x="32" y="276" font-size="48" fill="#1F45E6">02</text>
+<rect x="130" y="214" width="400" height="96" fill="#121212" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="154" y="248" font-size="20" font-weight="700" fill="#F3F3F0">Scaffold</text>
+<text class="m" x="154" y="272" font-size="13" fill="#CFCFC9">Claude Code extracts the components</text>
+<text class="m" x="154" y="292" font-size="13" fill="#CFCFC9">and generates the boilerplate</text>
+<path d="M330 310V342" stroke="#121212" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text class="d" x="32" y="406" font-size="48" fill="#1F45E6">03</text>
+<rect x="130" y="344" width="400" height="96" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="154" y="378" font-size="20" font-weight="700" fill="#121212">Build</text>
+<text class="m" x="154" y="402" font-size="13" fill="#5C5C57">Functional components matching</text>
+<text class="m" x="154" y="422" font-size="13" fill="#5C5C57">the design 1:1</text>
+<path d="M330 440V472" stroke="#121212" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text class="d" x="32" y="536" font-size="48" fill="#1F45E6">04</text>
+<rect x="130" y="474" width="400" height="96" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="154" y="508" font-size="20" font-weight="700" fill="#121212">Ship</text>
+<text class="m" x="154" y="532" font-size="13" fill="#5C5C57">Teammate reviews → QA →</text>
+<text class="m" x="154" y="552" font-size="13" fill="#5C5C57">production, via the CD pipeline</text>
+<rect x="572" y="214" width="196" height="196" fill="none" stroke="#5C5C57" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="m" x="590" y="244" font-size="11" fill="#5C5C57">IN PARALLEL</text>
+<text class="s" x="590" y="278" font-size="18" font-weight="700" fill="#121212">Test automation</text>
+<text class="m" x="590" y="308" font-size="13" fill="#5C5C57">Nightwatch,</text>
+<text class="m" x="590" y="328" font-size="13" fill="#5C5C57">10+ views and</text>
+<text class="m" x="590" y="348" font-size="13" fill="#5C5C57">their flows</text>
+<text class="m" x="590" y="384" font-size="11" fill="#5C5C57">Separate from the</text>
+<text class="m" x="590" y="400" font-size="11" fill="#5C5C57">Figma-based app</text>
+<text class="m" x="32" y="586" font-size="11" fill="#5C5C57">Generic illustration of the workflow, not a specific client system.</text>
+</svg>

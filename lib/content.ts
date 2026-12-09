@@ -53,7 +53,8 @@ export const cases: CaseStudy[] = [
     role: "Mid-level software engineer, Full-Stack Labs",
     stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
     outcome: "10+ views under automated tests · 100+ tasks completed",
-    imageLabel: "Test flow / Figma-to-code",
+    imageLabel: "Generic workflow illustration",
+    image: "/diagrams/case-02.svg",
   },
   {
     id: "03",
