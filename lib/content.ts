@@ -34,7 +34,7 @@ export const stats = [
 export const cases: CaseStudy[] = [
   {
     id: "01",
-    period: "2021–2023",
+    period: "Nov 2021 – Oct 2023",
     title: "Leading a greenfield platform from architecture to team",
     summary:
       "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
@@ -58,7 +58,7 @@ export const cases: CaseStudy[] = [
   },
   {
     id: "03",
-    period: "2024–2026",
+    period: "Feb 2024 – Jan 2026",
     title: "Taking a platform from 10+ second loads to under one second",
     summary:
       "Took a legacy platform built on vanilla JavaScript, with more microservices than it needed and a lot of technical debt, and moved it to TypeScript on Next.js with a cleaner, more maintainable REST API on Firestore. Removed unused cloud services and optimized 30+ endpoints, taking load times from over 10 seconds to under 1, which made room for new heavy features without hurting performance.",
@@ -70,7 +70,7 @@ export const cases: CaseStudy[] = [
   },
   {
     id: "04",
-    period: "2019–2021",
+    period: "Oct 2019 – Sep 2021",
     title: "Upgrading a legacy AngularJS platform and making courses real-time",
     summary:
       "Upgraded a legacy platform from AngularJS to Angular 10 on the frontend and from JavaScript to TypeScript on the backend. Then used Firebase Cloud Functions and Firebase Realtime Database to add real-time behavior to courses offered to the platform's users, so they could track their progress and earn badges and certificates along the way.",
@@ -84,9 +84,9 @@ export const cases: CaseStudy[] = [
 
 export const experience = [
   { when: "Apr 2024 — Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
-  { when: "2024 — 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
-  { when: "2021 — 2023", role: "Full Stack Developer", company: "Sumadi" },
-  { when: "2019 — 2021", role: "Angular Developer", company: "Laureate International Universities" },
+  { when: "Feb 2024 — Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
+  { when: "Nov 2021 — Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
+  { when: "Oct 2019 — Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
 ];
 
 export const skills = [
