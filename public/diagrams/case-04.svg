@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
 <title id="t">Case 04 upgrade and real-time features</title>
-<desc id="d">Before: AngularJS frontend and JavaScript backend. After: Angular 10 frontend and TypeScript backend. Also added: real-time behavior for 20 or more features, such as course progress, badges and certificates, using Firebase Cloud Functions and a realtime database. Generic illustration.</desc>
+<desc id="d">Before: AngularJS frontend and JavaScript backend. After: Angular 10 frontend and TypeScript backend. Also added: real-time behavior for 20 or more features, such as course progress, badges and certificates, using Firebase Cloud Functions and Firebase Realtime Database. Generic illustration.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#121212"/></marker>
 <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F45E6"/></marker>
@@ -38,7 +38,7 @@
 <rect x="614" y="368" width="112" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
 <text class="s" x="670" y="409" font-size="15" font-weight="600" text-anchor="middle" fill="#121212">Certificates</text>
 <path d="M442 403H470M584 403H612" stroke="#121212" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
-<text class="m" x="528" y="474" font-size="12" text-anchor="middle" fill="#5C5C57">Firebase Cloud Functions + realtime database</text>
+<text class="m" x="528" y="474" font-size="12" text-anchor="middle" fill="#5C5C57">Firebase Cloud Functions + Firebase Realtime Database</text>
 
 <text class="m" x="32" y="586" font-size="11" fill="#5C5C57">Generic illustration, not a specific client system.</text>
 </svg>
