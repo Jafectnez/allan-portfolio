@@ -17,37 +17,33 @@ export default function Home() {
 
       <main>
         <section className="hero">
-          <div className="hero-top">
+          <div className="hero-copy">
             <div className="eyebrow mono">● {profile.location}</div>
             <h1 className="display">
               {profile.headline[0]}
               <br />
               {profile.headline[1]}
             </h1>
-          </div>
-          <div className="hero-body">
-            <div className="hero-copy">
-              <p className="intro">{profile.intro}</p>
-              <div className="actions mono">
-                <a className="btn btn-primary" href="#work">
-                  Read the case studies →
-                </a>
-                <a className="btn" href={`mailto:${profile.email}`}>
-                  {profile.email}
-                </a>
-              </div>
+            <p className="intro">{profile.intro}</p>
+            <div className="actions mono">
+              <a className="btn btn-primary" href="#work">
+                Read the case studies →
+              </a>
+              <a className="btn" href={`mailto:${profile.email}`}>
+                {profile.email}
+              </a>
             </div>
-            <figure className="portrait">
-              <Image
-                src="/profile.jpg"
-                alt={`Portrait of ${profile.name}`}
-                width={960}
-                height={1200}
-                sizes="(max-width: 760px) 100vw, 280px"
-                preload
-              />
-            </figure>
           </div>
+          <figure className="portrait">
+            <Image
+              src="/profile.jpg"
+              alt={`Portrait of ${profile.name}`}
+              width={960}
+              height={1200}
+              sizes="(max-width: 900px) 100vw, 320px"
+              preload
+            />
+          </figure>
         </section>
 
         <section className="stats" aria-label="Highlights">
