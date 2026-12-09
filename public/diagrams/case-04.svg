@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
-<title id="t">Case 04 upgrade and real-time features</title>
+<title id="t">Upgrade and real-time features</title>
 <desc id="d">Before: AngularJS frontend with Node.js and vanilla JavaScript. After: Angular 10 frontend with Node.js and TypeScript. Also added: real-time behavior for 20 or more features, such as course progress, badges and certificates, using Firebase Cloud Functions and Firebase Realtime Database. Generic illustration.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#121212"/></marker>
@@ -11,7 +11,7 @@
 </style>
 </defs>
 <rect width="800" height="600" fill="#F3F3F0"/>
-<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">CASE 04 — UPGRADE + REAL TIME</text>
+<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">UPGRADE + REAL TIME</text>
 
 <rect x="32" y="84" width="300" height="150" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
 <text class="m" x="182" y="114" font-size="12" text-anchor="middle" fill="#5C5C57">BEFORE</text>
@@ -26,7 +26,7 @@
 <text class="s" x="618" y="192" font-size="17" font-weight="600" text-anchor="middle" fill="#F3F3F0">Node.js + TypeScript</text>
 
 <rect x="32" y="278" width="736" height="262" fill="none" stroke="#1F45E6" stroke-width="2" stroke-dasharray="6 5"/>
-<text class="m" x="56" y="310" font-size="12" fill="#1F45E6">ALSO ADDED — REAL TIME</text>
+<text class="m" x="56" y="310" font-size="12" fill="#1F45E6">ALSO ADDED · REAL TIME</text>
 
 <text class="d" x="56" y="440" font-size="104" fill="#121212">20+</text>
 <text class="m" x="56" y="474" font-size="13" fill="#5C5C57">features made real-time</text>

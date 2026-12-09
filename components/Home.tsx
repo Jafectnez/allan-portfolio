@@ -70,13 +70,12 @@ export default function Home({ lang }: { lang: Lang }) {
         <section id="work" className="section">
           <div className="section-head">
             <h2 className="display">{ui.selectedWork}</h2>
-            <div className="note mono">{ui.workNote}</div>
           </div>
           {cases.map((c) => (
             <article className="case" key={c.id}>
               <div>
                 <div className="case-tag mono">
-                  {ui.caseLabel} {c.id} — {c.period}
+                  {ui.caseLabel} {c.id} · {c.period}
                 </div>
                 <h3>{c.title}</h3>
                 <p>{c.summary}</p>

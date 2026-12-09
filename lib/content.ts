@@ -21,7 +21,6 @@ export type Content = {
     readCases: string;
     highlights: string;
     selectedWork: string;
-    workNote: string;
     caseLabel: string;
     roleLabel: string;
     stackLabel: string;
@@ -68,7 +67,7 @@ const shared = {
 
 const en: Content = {
   meta: {
-    title: `${shared.name} — Full Stack Developer`,
+    title: `${shared.name} | Full Stack Developer`,
     description:
       "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends.",
   },
@@ -79,13 +78,12 @@ const en: Content = {
     readCases: "Read the case studies →",
     highlights: "Highlights",
     selectedWork: "Selected work",
-    workNote: "Client work is private — these are write-ups, not code.",
     caseLabel: "Case",
     roleLabel: "Role",
     stackLabel: "Stack",
     outcomeLabel: "Outcome",
     experience: "Experience",
-    contactLabel: "03 — Contact",
+    contactLabel: "03 Contact",
     cta: "Let's build something →",
     portraitAlt: "Portrait of",
   },
@@ -96,7 +94,7 @@ const en: Content = {
     location: "Based in Honduras · UTC−6 · Remote",
     headline: ["I build the platform,", "not just the screens."],
     intro:
-      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a team of eight.",
+      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a production platform.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Spanish (native) · English (C1)",
@@ -110,18 +108,6 @@ const en: Content = {
   cases: [
     {
       id: "01",
-      period: "Nov 2021 – Oct 2023",
-      title: "Leading a greenfield platform from architecture to team",
-      summary:
-        "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
-      role: "Lead Developer, Technical Design with PM/PO",
-      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
-      outcome: "Admin panel, consumer app and external service working as one connected platform",
-      imageLabel: "Generic architecture illustration",
-      image: "/diagrams/case-01.svg",
-    },
-    {
-      id: "02",
       period: "Apr 2024 – Oct 2026",
       title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
       summary:
@@ -130,10 +116,10 @@ const en: Content = {
       stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
       outcome: "10+ views under automated tests · 100+ tasks completed",
       imageLabel: "Generic workflow illustration",
-      image: "/diagrams/case-02.svg",
+      image: "/diagrams/case-01.svg",
     },
     {
-      id: "03",
+      id: "02",
       period: "Feb 2024 – Jan 2026",
       title: "Taking a platform from 10+ second loads to under one second",
       summary:
@@ -142,6 +128,18 @@ const en: Content = {
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
       imageLabel: "Generic before and after illustration",
+      image: "/diagrams/case-02.svg",
+    },
+    {
+      id: "03",
+      period: "Nov 2021 – Oct 2023",
+      title: "Leading a greenfield platform from architecture to team",
+      summary:
+        "Led the technical design of a fully interconnected platform made of two frontends and two APIs: an admin panel to manage content and a consumer app to use it, each with its own API. Both run on an AWS infrastructure for authentication, database and background processing, and integrate with an external service as an optional layer. Trained the eight developers who joined.",
+      role: "Lead Developer, Technical Design with PM/PO",
+      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
+      outcome: "Admin panel, consumer app and external service working as one connected platform",
+      imageLabel: "Generic architecture illustration",
       image: "/diagrams/case-03.svg",
     },
     {
@@ -158,17 +156,17 @@ const en: Content = {
     },
   ],
   experience: [
-    { when: "Apr 2024 — Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
-    { when: "Feb 2024 — Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
-    { when: "Nov 2021 — Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
-    { when: "Oct 2019 — Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
+    { when: "Apr 2024 – Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
+    { when: "Feb 2024 – Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
+    { when: "Nov 2021 – Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
+    { when: "Oct 2019 – Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
   ],
   skills: shared.skills,
 };
 
 const es: Content = {
   meta: {
-    title: `${shared.name} — Desarrollador Full Stack`,
+    title: `${shared.name} | Desarrollador Full Stack`,
     description:
       "Desarrollador full stack con 6 años de experiencia en sistemas heredados, backends de varios servicios y micro frontends.",
   },
@@ -179,13 +177,12 @@ const es: Content = {
     readCases: "Leer los casos →",
     highlights: "Destacados",
     selectedWork: "Trabajo seleccionado",
-    workNote: "El trabajo para clientes es privado: son reseñas, no código.",
     caseLabel: "Caso",
     roleLabel: "Rol",
     stackLabel: "Stack",
     outcomeLabel: "Resultado",
     experience: "Experiencia",
-    contactLabel: "03 — Contacto",
+    contactLabel: "03 Contacto",
     cta: "Construyamos algo →",
     portraitAlt: "Retrato de",
   },
@@ -196,7 +193,7 @@ const es: Content = {
     location: "Desde Honduras · UTC−6 · Remoto",
     headline: ["Construyo la plataforma,", "no solo las pantallas."],
     intro:
-      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta un equipo de ocho.",
+      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta una plataforma en producción.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Español (nativo) · Inglés (C1)",
@@ -210,18 +207,6 @@ const es: Content = {
   cases: [
     {
       id: "01",
-      period: "Nov 2021 – Oct 2023",
-      title: "Liderando una plataforma desde cero: de la arquitectura al equipo",
-      summary:
-        "Lideré el diseño técnico de una plataforma totalmente interconectada, formada por dos frontends y dos APIs: un panel de administración para gestionar contenido y una app de consumo para usarlo, cada uno con su propia API. Ambas corren sobre infraestructura AWS para autenticación, base de datos y procesamiento en segundo plano, y se integran con un servicio externo como capa opcional. Capacité a los ocho desarrolladores que se unieron.",
-      role: "Desarrollador Líder, Diseño Técnico con PM/PO",
-      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
-      outcome: "Panel de administración, app de consumo y servicio externo funcionando como una sola plataforma conectada",
-      imageLabel: "Ilustración genérica de arquitectura",
-      image: "/diagrams/case-01-es.svg",
-    },
-    {
-      id: "02",
       period: "Abr 2024 – Oct 2026",
       title: "Mantener un producto grande confiable: pruebas, correcciones y UI 1:1",
       summary:
@@ -230,10 +215,10 @@ const es: Content = {
       stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
       outcome: "10+ vistas con pruebas automatizadas · 100+ tareas completadas",
       imageLabel: "Ilustración genérica del flujo de trabajo",
-      image: "/diagrams/case-02-es.svg",
+      image: "/diagrams/case-01-es.svg",
     },
     {
-      id: "03",
+      id: "02",
       period: "Feb 2024 – Ene 2026",
       title: "Llevando una plataforma de más de 10 segundos de carga a menos de uno",
       summary:
@@ -242,6 +227,18 @@ const es: Content = {
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Carga de más de 10s a menos de 1s · 30+ endpoints optimizados",
       imageLabel: "Ilustración genérica de antes y después",
+      image: "/diagrams/case-02-es.svg",
+    },
+    {
+      id: "03",
+      period: "Nov 2021 – Oct 2023",
+      title: "Liderando una plataforma desde cero: de la arquitectura al equipo",
+      summary:
+        "Lideré el diseño técnico de una plataforma totalmente interconectada, formada por dos frontends y dos APIs: un panel de administración para gestionar contenido y una app de consumo para usarlo, cada uno con su propia API. Ambas corren sobre infraestructura AWS para autenticación, base de datos y procesamiento en segundo plano, y se integran con un servicio externo como capa opcional. Capacité a los ocho desarrolladores que se unieron.",
+      role: "Desarrollador Líder, Diseño Técnico con PM/PO",
+      stack: "Node.js · TypeScript · Apollo GraphQL · TypeORM · PostgreSQL · React · AWS",
+      outcome: "Panel de administración, app de consumo y servicio externo funcionando como una sola plataforma conectada",
+      imageLabel: "Ilustración genérica de arquitectura",
       image: "/diagrams/case-03-es.svg",
     },
     {
@@ -258,10 +255,10 @@ const es: Content = {
     },
   ],
   experience: [
-    { when: "Abr 2024 — Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
-    { when: "Feb 2024 — Ene 2026", role: "Consultor Full Stack", company: "Abstract Development Studio" },
-    { when: "Nov 2021 — Oct 2023", role: "Desarrollador Full Stack", company: "Sumadi" },
-    { when: "Oct 2019 — Sep 2021", role: "Desarrollador Angular", company: "Laureate International Universities" },
+    { when: "Abr 2024 – Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
+    { when: "Feb 2024 – Ene 2026", role: "Consultor Full Stack", company: "Abstract Development Studio" },
+    { when: "Nov 2021 – Oct 2023", role: "Desarrollador Full Stack", company: "Sumadi" },
+    { when: "Oct 2019 – Sep 2021", role: "Desarrollador Angular", company: "Laureate International Universities" },
   ],
   skills: shared.skills,
 };

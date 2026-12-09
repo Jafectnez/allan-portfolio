@@ -1,34 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="es" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
-<title id="t">Antes y después del caso 03</title>
-<desc id="d">Dos barras verticales. Antes: más de 10 segundos de carga, JavaScript puro, más microservicios de los necesarios y mucha deuda técnica. Después: menos de 1 segundo, TypeScript sobre Next.js con una API REST limpia y mantenible. Ilustración genérica.</desc>
+<title id="t">Arquitectura de la plataforma</title>
+<desc id="d">Un panel de administración y una app de consumo, cada uno con su propia API. Ambas APIs usan autenticación en la nube, una base de datos y funciones serverless. Un servicio externo opcional está entre los dos frontends. Ilustración genérica.</desc>
 <defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#121212"/></marker>
 <style>
 .m{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
-.d{font-family:'Archivo',Impact,'Arial Narrow',sans-serif;font-weight:800}
+.s{font-family:Inter,system-ui,sans-serif}
 </style>
 </defs>
 <rect width="800" height="600" fill="#F3F3F0"/>
-<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">CASO 03 — ANTES / DESPUÉS · TIEMPO DE CARGA</text>
+<text class="m" x="32" y="44" font-size="12" fill="#5C5C57">VISIÓN GENERAL</text>
+<text class="m" x="32" y="580" font-size="11" fill="#5C5C57">Ilustración genérica, no es un sistema de un cliente específico.</text>
 
-<text class="m" x="240" y="108" font-size="12" text-anchor="middle" fill="#5C5C57">ANTES</text>
-<text class="m" x="560" y="108" font-size="12" text-anchor="middle" fill="#1F45E6">DESPUÉS</text>
+<rect x="540" y="76" width="232" height="448" fill="none" stroke="#5C5C57" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="m" x="552" y="98" font-size="12" fill="#5C5C57">AWS</text>
 
-<path d="M320 130H640" stroke="#5C5C57" stroke-width="1.5" stroke-dasharray="6 5"/>
-<rect x="160" y="130" width="160" height="310" fill="#121212"/>
-<text class="d" x="240" y="200" font-size="52" text-anchor="middle" fill="#F3F3F0">&gt;10s</text>
+<rect x="32" y="110" width="200" height="80" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="132" y="146" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Panel de administración</text>
+<text class="m" x="132" y="168" font-size="11" text-anchor="middle" fill="#5C5C57">gestión interna</text>
 
-<rect x="480" y="412" width="160" height="28" fill="#1F45E6"/>
-<text class="d" x="560" y="396" font-size="52" text-anchor="middle" fill="#121212">&lt;1s</text>
+<rect x="32" y="410" width="200" height="80" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="132" y="446" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">App de consumo</text>
+<text class="m" x="132" y="468" font-size="11" text-anchor="middle" fill="#5C5C57">usuarios finales</text>
 
-<path d="M64 440H736" stroke="#121212" stroke-width="1.5"/>
+<rect x="32" y="250" width="200" height="100" fill="none" stroke="#1F45E6" stroke-width="2" stroke-dasharray="6 5"/>
+<text class="s" x="132" y="296" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Servicio externo</text>
+<text class="m" x="132" y="318" font-size="11" text-anchor="middle" fill="#1F45E6">capa opcional</text>
+<path d="M132 190V250M132 350V410" stroke="#1F45E6" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
 
-<text class="m" x="240" y="476" font-size="14" text-anchor="middle" fill="#121212">JavaScript puro</text>
-<text class="m" x="240" y="500" font-size="14" text-anchor="middle" fill="#121212">Más microservicios de los necesarios</text>
-<text class="m" x="240" y="524" font-size="14" text-anchor="middle" fill="#121212">Mucha deuda técnica</text>
+<rect x="300" y="110" width="200" height="80" fill="#121212"/>
+<text class="s" x="400" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#F3F3F0">API de admin</text>
+<text class="m" x="400" y="168" font-size="11" text-anchor="middle" fill="#CFCFC9">Node.js · TypeScript</text>
+<rect x="300" y="410" width="200" height="80" fill="#121212"/>
+<text class="s" x="400" y="446" font-size="17" font-weight="700" text-anchor="middle" fill="#F3F3F0">API de consumo</text>
+<text class="m" x="400" y="468" font-size="11" text-anchor="middle" fill="#CFCFC9">Node.js · TypeScript</text>
 
-<text class="m" x="560" y="476" font-size="14" text-anchor="middle" fill="#121212">TypeScript sobre Next.js</text>
-<text class="m" x="560" y="500" font-size="14" text-anchor="middle" fill="#121212">API REST limpia</text>
-<text class="m" x="560" y="524" font-size="14" text-anchor="middle" fill="#121212">Más fácil de mantener</text>
+<rect x="560" y="115" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="156" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Autenticación</text>
+<rect x="560" y="265" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="306" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Base de datos</text>
+<rect x="560" y="415" width="192" height="70" fill="#F3F3F0" stroke="#121212" stroke-width="1.5"/>
+<text class="s" x="656" y="456" font-size="16" font-weight="600" text-anchor="middle" fill="#121212">Funciones Lambda</text>
 
-<text class="m" x="32" y="586" font-size="11" fill="#5C5C57">Ilustración genérica, no es un sistema de un cliente específico.</text>
+<g stroke="#121212" stroke-width="1.5" fill="none">
+<path d="M232 150H298" marker-end="url(#a)"/>
+<path d="M232 450H298" marker-end="url(#a)"/>
+<path d="M500 150H520M500 450H520M520 150V450"/>
+<path d="M520 150H558" marker-end="url(#a)"/>
+<path d="M520 300H558" marker-end="url(#a)"/>
+<path d="M520 450H558" marker-end="url(#a)"/>
+</g>
 </svg>
