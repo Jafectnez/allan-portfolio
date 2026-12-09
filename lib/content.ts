@@ -71,13 +71,14 @@ export const cases: CaseStudy[] = [
   {
     id: "04",
     period: "2019–2021",
-    title: "Refactoring a legacy AngularJS platform end to end",
+    title: "Upgrading a legacy AngularJS platform and making courses real-time",
     summary:
-      "Moved the frontend from AngularJS to Angular and the backend from JavaScript to TypeScript, then fixed performance with GCP microservices and Python background jobs for real-time behaviour.",
+      "Upgraded a legacy platform from AngularJS to Angular 10 on the frontend and from JavaScript to TypeScript on the backend. Then used Firebase Cloud Functions and a realtime database to add real-time behavior to courses offered to the platform's users, so they could track their progress and earn badges and certificates along the way.",
     role: "Angular developer",
-    stack: "Angular · TypeScript · Node.js · Python · GCP · Firestore",
+    stack: "Angular 10 · TypeScript · Node.js · Firebase · Python · GCP",
     outcome: "20+ features made real-time; 50+ features shipped",
-    imageLabel: "Migration map",
+    imageLabel: "Generic upgrade and real-time illustration",
+    image: "/diagrams/case-04.svg",
   },
 ];
 
