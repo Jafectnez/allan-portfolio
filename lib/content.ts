@@ -18,7 +18,7 @@ export const profile = {
   location: "Based in Honduras · UTC−6 · Remote",
   headline: ["I build the platform,", "not just the screens."],
   intro:
-    "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends. I've led the technical planning of a greenfield platform from first commit to a team of eight.",
+    "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a team of eight.",
   linkedin: "https://www.linkedin.com/in/jafect-martinez/",
   github: "https://github.com/jafectnez",
   languages: "Spanish (native) · English (C1)",
