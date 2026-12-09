@@ -59,13 +59,14 @@ export const cases: CaseStudy[] = [
   {
     id: "03",
     period: "2024–2026",
-    title: "Taking a platform from 15-second loads to under one second",
+    title: "Taking a platform from 10+ second loads to under one second",
     summary:
-      "On a platform migrated from legacy JavaScript microservices to a Next.js + TypeScript REST API on Firestore, I removed unused cloud services and optimized 30+ endpoints. The app now loads in under a second instead of 15, which made room for new heavy features without hurting performance.",
+      "Took a legacy platform built on vanilla JavaScript, with more microservices than it needed and a lot of technical debt, and moved it to TypeScript on Next.js with a cleaner, more maintainable REST API on Firestore. Removed unused cloud services and optimized 30+ endpoints, taking load times from over 10 seconds to under 1, which made room for new heavy features without hurting performance.",
     role: "Full stack consultant",
     stack: "Next.js · TypeScript · Firestore",
-    outcome: "Load time from 15s to under 1s · 30+ endpoints optimized",
-    imageLabel: "Before / after diagram",
+    outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
+    imageLabel: "Generic before and after illustration",
+    image: "/diagrams/case-03.svg",
   },
   {
     id: "04",
