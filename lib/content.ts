@@ -13,7 +13,7 @@ export type CaseStudy = {
 
 export const profile = {
   name: "Allan Martínez",
-  title: "full stack",
+  title: "Full Stack Developer",
   email: "Jafectnez@gmail.com",
   location: "Based in Honduras · UTC−6 · Remote",
   headline: ["I build the platform,", "not just the screens."],
