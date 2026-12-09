@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cases, experience, profile, skills, stats } from "@/lib/content";
 
 export default function Home() {
@@ -24,14 +25,28 @@ export default function Home() {
               {profile.headline[1]}
             </h1>
           </div>
-          <p className="intro">{profile.intro}</p>
-          <div className="actions mono">
-            <a className="btn btn-primary" href="#work">
-              Read the case studies →
-            </a>
-            <a className="btn" href={`mailto:${profile.email}`}>
-              {profile.email}
-            </a>
+          <div className="hero-body">
+            <div className="hero-copy">
+              <p className="intro">{profile.intro}</p>
+              <div className="actions mono">
+                <a className="btn btn-primary" href="#work">
+                  Read the case studies →
+                </a>
+                <a className="btn" href={`mailto:${profile.email}`}>
+                  {profile.email}
+                </a>
+              </div>
+            </div>
+            <figure className="portrait">
+              <Image
+                src="/profile.jpg"
+                alt={`Portrait of ${profile.name}`}
+                width={960}
+                height={1200}
+                sizes="(max-width: 760px) 100vw, 280px"
+                preload
+              />
+            </figure>
           </div>
         </section>
 
