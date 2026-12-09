@@ -26,8 +26,8 @@ export const profile = {
 
 export const stats = [
   { value: "6", label: "Years shipping" },
+  { value: "<1s", label: "Load time, down from 10s+" },
   { value: "100+", label: "Features designed & shipped" },
-  { value: "6", label: "Projects set up from zero" },
   { value: "8", label: "Developers onboarded" },
 ];
 
