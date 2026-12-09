@@ -94,7 +94,7 @@ const en: Content = {
     location: "Based in Honduras · UTC−6 · Remote",
     headline: ["I build the platform,", "not just the screens."],
     intro:
-      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to a production platform.",
+      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to production.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Spanish (native) · English (C1)",
@@ -108,18 +108,6 @@ const en: Content = {
   cases: [
     {
       id: "01",
-      period: "Apr 2024 – Oct 2026",
-      title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
-      summary:
-        "Joined a multi-functional team on a mature product. Put automated end-to-end tests around the critical flows, cleared 100+ maintenance tasks across the SQL, GraphQL and JavaScript layers, and turned full Figma designs into pixel-matched components, using Claude Code to generate the boilerplate.",
-      role: "Mid-Level Software Engineer, Full-Stack Labs",
-      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
-      outcome: "10+ views under automated tests · 100+ tasks completed",
-      imageLabel: "Generic workflow illustration",
-      image: "/diagrams/case-01.svg",
-    },
-    {
-      id: "02",
       period: "Feb 2024 – Jan 2026",
       title: "Taking a platform from 10+ second loads to under one second",
       summary:
@@ -128,6 +116,18 @@ const en: Content = {
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
       imageLabel: "Generic before and after illustration",
+      image: "/diagrams/case-01.svg",
+    },
+    {
+      id: "02",
+      period: "Apr 2024 – Oct 2026",
+      title: "Keeping a large product reliable: tests, fixes and 1:1 UI",
+      summary:
+        "Joined a multi-functional team on a mature product. Put automated end-to-end tests around the critical flows, cleared 100+ maintenance tasks across the SQL, GraphQL and JavaScript layers, and turned full Figma designs into pixel-matched components, using Claude Code to generate the boilerplate.",
+      role: "Mid-Level Software Engineer, Full-Stack Labs",
+      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
+      outcome: "10+ views under automated tests · 100+ tasks completed",
+      imageLabel: "Generic workflow illustration",
       image: "/diagrams/case-02.svg",
     },
     {
@@ -193,7 +193,7 @@ const es: Content = {
     location: "Desde Honduras · UTC−6 · Remoto",
     headline: ["Construyo la plataforma,", "no solo las pantallas."],
     intro:
-      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta una plataforma en producción.",
+      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta producción.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Español (nativo) · Inglés (C1)",
@@ -207,18 +207,6 @@ const es: Content = {
   cases: [
     {
       id: "01",
-      period: "Abr 2024 – Oct 2026",
-      title: "Mantener un producto grande confiable: pruebas, correcciones y UI 1:1",
-      summary:
-        "Me uní a un equipo multifuncional en un producto maduro. Puse pruebas automatizadas de extremo a extremo alrededor de los flujos críticos, resolví más de 100 tareas de mantenimiento en las capas de SQL, GraphQL y JavaScript, y convertí diseños completos de Figma en componentes idénticos al diseño, usando Claude Code para generar el código base.",
-      role: "Ingeniero de Software Mid-Level, Full-Stack Labs",
-      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
-      outcome: "10+ vistas con pruebas automatizadas · 100+ tareas completadas",
-      imageLabel: "Ilustración genérica del flujo de trabajo",
-      image: "/diagrams/case-01-es.svg",
-    },
-    {
-      id: "02",
       period: "Feb 2024 – Ene 2026",
       title: "Llevando una plataforma de más de 10 segundos de carga a menos de uno",
       summary:
@@ -227,6 +215,18 @@ const es: Content = {
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Carga de más de 10s a menos de 1s · 30+ endpoints optimizados",
       imageLabel: "Ilustración genérica de antes y después",
+      image: "/diagrams/case-01-es.svg",
+    },
+    {
+      id: "02",
+      period: "Abr 2024 – Oct 2026",
+      title: "Mantener un producto grande confiable: pruebas, correcciones y UI 1:1",
+      summary:
+        "Me uní a un equipo multifuncional en un producto maduro. Puse pruebas automatizadas de extremo a extremo alrededor de los flujos críticos, resolví más de 100 tareas de mantenimiento en las capas de SQL, GraphQL y JavaScript, y convertí diseños completos de Figma en componentes idénticos al diseño, usando Claude Code para generar el código base.",
+      role: "Ingeniero de Software Mid-Level, Full-Stack Labs",
+      stack: "TypeScript · GraphQL · SQL · Nightwatch · Figma · Claude Code",
+      outcome: "10+ vistas con pruebas automatizadas · 100+ tareas completadas",
+      imageLabel: "Ilustración genérica del flujo de trabajo",
       image: "/diagrams/case-02-es.svg",
     },
     {
