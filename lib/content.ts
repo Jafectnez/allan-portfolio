@@ -54,13 +54,24 @@ const shared = {
   github: "https://github.com/jafectnez",
   skills: [
     "TypeScript",
+    "JavaScript",
+    "Python",
+    "SQL",
+    "React",
     "Next.js",
+    "Angular",
     "Node.js",
     "GraphQL",
-    "SQL / PostgreSQL",
-    "Python",
-    "AWS",
-    "Google Cloud",
+    "REST",
+    "PostgreSQL",
+    "Firestore",
+    "AWS (S3, Lambda, SQS, SNS, Cognito)",
+    "Google Cloud (Cloud Run, Cloud Functions, Cloud Storage)",
+    "Jest",
+    "Vitest",
+    "Nightwatch",
+    "Docker",
+    "GitHub Actions",
     "Claude Code",
   ],
 };
@@ -69,7 +80,7 @@ const en: Content = {
   meta: {
     title: `${shared.name} | Full Stack Developer`,
     description:
-      "Full stack developer with 6 years across legacy systems, multi-service backends and micro frontends.",
+      "Full stack developer with 7 years of experience in TypeScript, Node.js and React, across legacy systems, multi-service backends and micro frontends.",
   },
   ui: {
     mainNav: "Main",
@@ -82,7 +93,7 @@ const en: Content = {
     roleLabel: "Role",
     stackLabel: "Stack",
     outcomeLabel: "Outcome",
-    experience: "Experience",
+    experience: "Experience & Education",
     contactLabel: "03 Contact",
     cta: "Let's build something →",
     portraitAlt: "Portrait of",
@@ -94,16 +105,16 @@ const en: Content = {
     location: "Based in Honduras · UTC−6 · Remote",
     headline: ["I build the platform,", "not just the screens."],
     intro:
-      "I'm a full stack developer who turns slow, tangled systems into clean ones. In six years I've taken a platform from 10-second loads to under one, moved legacy AngularJS and JavaScript code to TypeScript, and led a greenfield platform from the first commit to production.",
+      "I'm a full stack developer with 7 years of experience in TypeScript, Node.js and React. I've led the technical design of a greenfield platform, modernized legacy systems (cutting load times from over 10 seconds to under 1) and trained eight developers. I use Claude Code as an AI agent in my development workflow, for example to turn Figma designs into component boilerplate.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Spanish (native) · English (C1)",
   },
   stats: [
-    { value: "6", label: "Years shipping" },
+    { value: "7", label: "Years shipping" },
     { value: "<1s", label: "Load time, down from 10s+" },
-    { value: "100+", label: "Features designed & shipped" },
-    { value: "8", label: "Developers onboarded" },
+    { value: "100+", label: "Maintenance tasks cleared" },
+    { value: "8", label: "Developers trained" },
   ],
   cases: [
     {
@@ -112,7 +123,7 @@ const en: Content = {
       title: "Taking a platform from 10+ second loads to under one second",
       summary:
         "Took a legacy platform built on vanilla JavaScript, with more microservices than it needed and a lot of technical debt, and moved it to TypeScript on Next.js with a cleaner, more maintainable REST API on Firestore. Removed unused cloud services and optimized 30+ endpoints, taking load times from over 10 seconds to under 1, which made room for new heavy features without hurting performance.",
-      role: "Full Stack Consultant",
+      role: "Full Stack Developer Consultant",
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Load time from 10s+ to under 1s · 30+ endpoints optimized",
       imageLabel: "Generic before and after illustration",
@@ -157,9 +168,10 @@ const en: Content = {
   ],
   experience: [
     { when: "Apr 2024 – Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
-    { when: "Feb 2024 – Jan 2026", role: "Full Stack Consultant", company: "Abstract Development Studio" },
+    { when: "Feb 2024 – Jan 2026", role: "Full Stack Developer Consultant", company: "Abstract Development Studio S.A." },
     { when: "Nov 2021 – Oct 2023", role: "Full Stack Developer", company: "Sumadi" },
     { when: "Oct 2019 – Sep 2021", role: "Angular Developer", company: "Laureate International Universities" },
+    { when: "2020", role: "Bachelor's Degree in Systems Engineering", company: "Universidad Nacional Autónoma de Honduras" },
   ],
   skills: shared.skills,
 };
@@ -168,7 +180,7 @@ const es: Content = {
   meta: {
     title: `${shared.name} | Desarrollador Full Stack`,
     description:
-      "Desarrollador full stack con 6 años de experiencia en sistemas heredados, backends de varios servicios y micro frontends.",
+      "Desarrollador full stack con 7 años de experiencia en TypeScript, Node.js y React, en sistemas heredados, backends de varios servicios y micro frontends.",
   },
   ui: {
     mainNav: "Principal",
@@ -181,7 +193,7 @@ const es: Content = {
     roleLabel: "Rol",
     stackLabel: "Stack",
     outcomeLabel: "Resultado",
-    experience: "Experiencia",
+    experience: "Experiencia y educación",
     contactLabel: "03 Contacto",
     cta: "Construyamos algo →",
     portraitAlt: "Retrato de",
@@ -193,15 +205,15 @@ const es: Content = {
     location: "Desde Honduras · UTC−6 · Remoto",
     headline: ["Construyo la plataforma,", "no solo las pantallas."],
     intro:
-      "Soy un desarrollador full stack que convierte sistemas lentos y enredados en sistemas limpios. En seis años llevé una plataforma de cargas de 10 segundos a menos de uno, migré código heredado de AngularJS y JavaScript a TypeScript, y lideré una plataforma desde el primer commit hasta producción.",
+      "Soy un desarrollador full stack con 7 años de experiencia en TypeScript, Node.js y React. He liderado el diseño técnico de una plataforma desde cero, modernizado sistemas heredados (bajando los tiempos de carga de más de 10 segundos a menos de 1) y capacitado a ocho desarrolladores. Uso Claude Code como agente de IA en mi flujo de desarrollo, por ejemplo para convertir diseños de Figma en el código base de componentes.",
     linkedin: shared.linkedin,
     github: shared.github,
     languages: "Español (nativo) · Inglés (C1)",
   },
   stats: [
-    { value: "6", label: "Años entregando" },
+    { value: "7", label: "Años entregando" },
     { value: "<1s", label: "Tiempo de carga, antes 10s+" },
-    { value: "100+", label: "Funciones diseñadas y entregadas" },
+    { value: "100+", label: "Tareas de mantenimiento resueltas" },
     { value: "8", label: "Desarrolladores capacitados" },
   ],
   cases: [
@@ -211,7 +223,7 @@ const es: Content = {
       title: "Llevando una plataforma de más de 10 segundos de carga a menos de uno",
       summary:
         "Tomé una plataforma heredada en JavaScript puro, con más microservicios de los necesarios y mucha deuda técnica, y la llevé a TypeScript sobre Next.js con una API REST más limpia y mantenible sobre Firestore. Eliminé servicios en la nube sin uso y optimicé más de 30 endpoints, bajando los tiempos de carga de más de 10 segundos a menos de 1, lo que abrió espacio para nuevas funciones pesadas sin afectar el rendimiento.",
-      role: "Consultor Full Stack",
+      role: "Consultor Desarrollador Full Stack",
       stack: "Next.js · TypeScript · Firestore",
       outcome: "Carga de más de 10s a menos de 1s · 30+ endpoints optimizados",
       imageLabel: "Ilustración genérica de antes y después",
@@ -256,9 +268,10 @@ const es: Content = {
   ],
   experience: [
     { when: "Abr 2024 – Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
-    { when: "Feb 2024 – Ene 2026", role: "Consultor Full Stack", company: "Abstract Development Studio" },
+    { when: "Feb 2024 – Ene 2026", role: "Consultor Desarrollador Full Stack", company: "Abstract Development Studio S.A." },
     { when: "Nov 2021 – Oct 2023", role: "Desarrollador Full Stack", company: "Sumadi" },
     { when: "Oct 2019 – Sep 2021", role: "Desarrollador Angular", company: "Laureate International Universities" },
+    { when: "2020", role: "Ingeniería en Sistemas", company: "Universidad Nacional Autónoma de Honduras" },
   ],
   skills: shared.skills,
 };
