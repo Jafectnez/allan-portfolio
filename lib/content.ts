@@ -12,15 +12,32 @@ export type CaseStudy = {
   image?: string;
 };
 
+export type Project = {
+  tag: string;
+  title: string;
+  summary: string;
+  role: string;
+  stack: string;
+  outcome: string;
+  imageLabel: string;
+  image: string;
+  demo: { url: string; user: string; password: string };
+};
+
 export type Content = {
   meta: { title: string; description: string };
   ui: {
     mainNav: string;
-    nav: { work: string; experience: string; contact: string };
+    nav: { work: string; project: string; experience: string; contact: string };
     switchLang: { text: string; href: string; lang: Lang; label: string };
     readCases: string;
     highlights: string;
     selectedWork: string;
+    personalProject: string;
+    demoLabel: string;
+    demoOpen: string;
+    userLabel: string;
+    passwordLabel: string;
     caseLabel: string;
     roleLabel: string;
     stackLabel: string;
@@ -43,6 +60,7 @@ export type Content = {
   };
   stats: { value: string; label: string }[];
   cases: CaseStudy[];
+  project: Project;
   experience: { when: string; role: string; company: string }[];
   skills: string[];
 };
@@ -84,17 +102,22 @@ const en: Content = {
   },
   ui: {
     mainNav: "Main",
-    nav: { work: "01 Work", experience: "02 Experience", contact: "03 Contact" },
+    nav: { work: "01 Work", project: "02 Project", experience: "03 Experience", contact: "04 Contact" },
     switchLang: { text: "ES", href: "/es", lang: "es", label: "Ver en español" },
     readCases: "Read the case studies →",
     highlights: "Highlights",
     selectedWork: "Selected work",
+    personalProject: "Personal project",
+    demoLabel: "Live demo",
+    demoOpen: "Open the demo →",
+    userLabel: "User",
+    passwordLabel: "Password",
     caseLabel: "Case",
     roleLabel: "Role",
     stackLabel: "Stack",
     outcomeLabel: "Outcome",
     experience: "Experience & Education",
-    contactLabel: "03 Contact",
+    contactLabel: "04 Contact",
     cta: "Let's build something →",
     portraitAlt: "Portrait of",
   },
@@ -166,6 +189,22 @@ const en: Content = {
       image: "/diagrams/case-04.svg",
     },
   ],
+  project: {
+    tag: "Personal project",
+    title: "EduPlatform: a multi-institution platform to run schools",
+    summary:
+      "A SaaS platform for schools to manage branches, enrollment, grades and cycles, with data isolated per institution. Its highlight is a backtracking schedule generator that avoids teacher conflicts across sections: it creates a draft, you review it and activate it, and the previous schedule is kept as history.",
+    role: "Design and full stack development (personal project)",
+    stack: "Next.js · TypeScript · PostgreSQL (RLS) · Better Auth · Vitest · GitHub Actions · Vercel · Neon",
+    outcome: "Schedule generator with draft, review and activation · live demo with 2 institutions (es/en)",
+    imageLabel: "Generic illustration of the schedule generator and the school cycle",
+    image: "/diagrams/case-05.svg",
+    demo: {
+      url: "https://mycollege.eduplatform-client.jafectnez.dev",
+      user: "principal@mycollege.eduplatform-client.jafectnez.dev",
+      password: "123456789",
+    },
+  },
   experience: [
     { when: "Apr 2024 – Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
     { when: "Feb 2024 – Jan 2026", role: "Full Stack Developer Consultant", company: "Abstract Development Studio S.A." },
@@ -184,17 +223,22 @@ const es: Content = {
   },
   ui: {
     mainNav: "Principal",
-    nav: { work: "01 Trabajo", experience: "02 Experiencia", contact: "03 Contacto" },
+    nav: { work: "01 Trabajo", project: "02 Proyecto", experience: "03 Experiencia", contact: "04 Contacto" },
     switchLang: { text: "EN", href: "/", lang: "en", label: "View in English" },
     readCases: "Leer los casos →",
     highlights: "Destacados",
     selectedWork: "Trabajo seleccionado",
+    personalProject: "Proyecto personal",
+    demoLabel: "Demo en línea",
+    demoOpen: "Abrir la demo →",
+    userLabel: "Usuario",
+    passwordLabel: "Contraseña",
     caseLabel: "Caso",
     roleLabel: "Rol",
     stackLabel: "Stack",
     outcomeLabel: "Resultado",
     experience: "Experiencia y educación",
-    contactLabel: "03 Contacto",
+    contactLabel: "04 Contacto",
     cta: "Construyamos algo →",
     portraitAlt: "Retrato de",
   },
@@ -266,6 +310,22 @@ const es: Content = {
       image: "/diagrams/case-04-es.svg",
     },
   ],
+  project: {
+    tag: "Proyecto personal",
+    title: "EduPlatform: una plataforma multi-institución para gestionar colegios",
+    summary:
+      "Plataforma SaaS para que colegios gestionen sucursales, matrícula, notas y ciclos, con datos aislados por institución. Su atractivo es un generador de horarios con backtracking que evita choques de maestros entre secciones: genera un borrador, lo revisas y lo activas, y el horario anterior queda como historial.",
+    role: "Diseño y desarrollo full stack (proyecto personal)",
+    stack: "Next.js · TypeScript · PostgreSQL (RLS) · Better Auth · Vitest · GitHub Actions · Vercel · Neon",
+    outcome: "Generador de horarios con borrador, revisión y activación · demo con 2 instituciones (es/en)",
+    imageLabel: "Ilustración genérica del generador de horarios y el ciclo escolar",
+    image: "/diagrams/case-05-es.svg",
+    demo: {
+      url: "https://micolegio.eduplatform-client.jafectnez.dev",
+      user: "director@micolegio.eduplatform-client.jafectnez.dev",
+      password: "123456789",
+    },
+  },
   experience: [
     { when: "Abr 2024 – Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
     { when: "Feb 2024 – Ene 2026", role: "Consultor Desarrollador Full Stack", company: "Abstract Development Studio S.A." },

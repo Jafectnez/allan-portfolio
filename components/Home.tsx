@@ -3,7 +3,7 @@ import Link from "next/link";
 import { content, type Lang } from "@/lib/content";
 
 export default function Home({ lang }: { lang: Lang }) {
-  const { ui, profile, stats, cases, experience, skills } = content[lang];
+  const { ui, profile, stats, cases, project, experience, skills } = content[lang];
 
   return (
     <div className="wrap">
@@ -13,6 +13,7 @@ export default function Home({ lang }: { lang: Lang }) {
         </div>
         <nav className="nav" aria-label={ui.mainNav}>
           <a href="#work">{ui.nav.work}</a>
+          <a href="#project">{ui.nav.project}</a>
           <a href="#experience">{ui.nav.experience}</a>
           <a href="#contact">{ui.nav.contact}</a>
           <Link
@@ -93,6 +94,42 @@ export default function Home({ lang }: { lang: Lang }) {
               </figure>
             </article>
           ))}
+        </section>
+
+        <section id="project" className="section">
+          <div className="section-head">
+            <h2 className="display">{ui.personalProject}</h2>
+          </div>
+          <article className="case">
+            <div>
+              <div className="case-tag mono">{project.tag}</div>
+              <h3>{project.title}</h3>
+              <p>{project.summary}</p>
+              <dl className="spec">
+                <dt className="mono">{ui.roleLabel}</dt>
+                <dd>{project.role}</dd>
+                <dt className="mono">{ui.stackLabel}</dt>
+                <dd>{project.stack}</dd>
+                <dt className="mono">{ui.outcomeLabel}</dt>
+                <dd>{project.outcome}</dd>
+              </dl>
+              <div className="demo">
+                <div className="demo-title mono">{ui.demoLabel}</div>
+                <dl className="spec demo-creds">
+                  <dt className="mono">{ui.userLabel}</dt>
+                  <dd className="mono">{project.demo.user}</dd>
+                  <dt className="mono">{ui.passwordLabel}</dt>
+                  <dd className="mono">{project.demo.password}</dd>
+                </dl>
+                <a className="btn btn-primary mono" href={project.demo.url} target="_blank" rel="noopener noreferrer">
+                  {ui.demoOpen}
+                </a>
+              </div>
+            </div>
+            <figure className="figure mono">
+              <img src={project.image} alt={project.imageLabel} />
+            </figure>
+          </article>
         </section>
 
         <section id="experience" className="section">
