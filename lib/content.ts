@@ -45,6 +45,7 @@ export type Content = {
     experience: string;
     contactLabel: string;
     cta: string;
+    cv: { label: string; href: string };
     portraitAlt: string;
   };
   profile: {
@@ -119,6 +120,7 @@ const en: Content = {
     experience: "Experience & Education",
     contactLabel: "04 Contact",
     cta: "Let's build something →",
+    cv: { label: "Download CV", href: "/Allan-Martinez-CV-en.pdf" },
     portraitAlt: "Portrait of",
   },
   profile: {
@@ -240,6 +242,7 @@ const es: Content = {
     experience: "Experiencia y educación",
     contactLabel: "04 Contacto",
     cta: "Construyamos algo →",
+    cv: { label: "Descargar CV", href: "/Allan-Martinez-CV-es.pdf" },
     portraitAlt: "Retrato de",
   },
   profile: {

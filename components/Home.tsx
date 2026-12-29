@@ -12,10 +12,10 @@ export default function Home({ lang }: { lang: Lang }) {
           {profile.name} <span>/ {profile.title}</span>
         </div>
         <nav className="nav" aria-label={ui.mainNav}>
-          <a href="#work">{ui.nav.work}</a>
-          <a href="#project">{ui.nav.project}</a>
-          <a href="#experience">{ui.nav.experience}</a>
-          <a href="#contact">{ui.nav.contact}</a>
+          <a href="#work" data-umami-event="nav-click" data-umami-event-section="work" data-umami-event-lang={lang}>{ui.nav.work}</a>
+          <a href="#project" data-umami-event="nav-click" data-umami-event-section="project" data-umami-event-lang={lang}>{ui.nav.project}</a>
+          <a href="#experience" data-umami-event="nav-click" data-umami-event-section="experience" data-umami-event-lang={lang}>{ui.nav.experience}</a>
+          <a href="#contact" data-umami-event="nav-click" data-umami-event-section="contact" data-umami-event-lang={lang}>{ui.nav.contact}</a>
           <Link
             className="lang"
             href={ui.switchLang.href}
@@ -39,11 +39,14 @@ export default function Home({ lang }: { lang: Lang }) {
             </h1>
             <p className="intro">{profile.intro}</p>
             <div className="actions mono">
-              <a className="btn btn-primary" href="#work">
+              <a className="btn btn-primary" href="#work" data-umami-event="read-cases-click" data-umami-event-lang={lang}>
                 {ui.readCases}
               </a>
-              <a className="btn" href={`mailto:${profile.email}`}>
+              <a className="btn" href={`mailto:${profile.email}`} data-umami-event="email-click" data-umami-event-where="hero" data-umami-event-lang={lang}>
                 {profile.email}
+              </a>
+              <a className="btn" href={ui.cv.href} download data-umami-event="cv-download" data-umami-event-where="hero" data-umami-event-lang={lang}>
+                {ui.cv.label}
               </a>
             </div>
           </div>
@@ -121,7 +124,7 @@ export default function Home({ lang }: { lang: Lang }) {
                   <dt className="mono">{ui.passwordLabel}</dt>
                   <dd className="mono">{project.demo.password}</dd>
                 </dl>
-                <a className="btn btn-primary mono" href={project.demo.url} target="_blank" rel="noopener noreferrer">
+                <a className="btn btn-primary mono" href={project.demo.url} target="_blank" rel="noopener noreferrer" data-umami-event="demo-open" data-umami-event-lang={lang}>
                   {ui.demoOpen}
                 </a>
               </div>
@@ -155,13 +158,13 @@ export default function Home({ lang }: { lang: Lang }) {
 
       <footer id="contact" className="contact">
         <div className="eyebrow mono">{ui.contactLabel}</div>
-        <a className="cta display" href={`mailto:${profile.email}`}>
+        <a className="cta display" href={`mailto:${profile.email}`} data-umami-event="email-click" data-umami-event-where="footer" data-umami-event-lang={lang}>
           {ui.cta}
         </a>
         <div className="foot mono">
           <span>{profile.email}</span>
           <span>
-            <a href={profile.linkedin}>LinkedIn</a> · <a href={profile.github}>GitHub</a>
+            <a href={profile.linkedin} data-umami-event="linkedin-click" data-umami-event-lang={lang}>LinkedIn</a> · <a href={profile.github} data-umami-event="github-click" data-umami-event-lang={lang}>GitHub</a> · <a href={ui.cv.href} download data-umami-event="cv-download" data-umami-event-where="footer" data-umami-event-lang={lang}>CV</a>
           </span>
           <span className="muted">{profile.languages}</span>
         </div>
