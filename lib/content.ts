@@ -13,6 +13,7 @@ export type CaseStudy = {
 };
 
 export type Project = {
+  id: string;
   tag: string;
   title: string;
   summary: string;
@@ -21,7 +22,7 @@ export type Project = {
   outcome: string;
   imageLabel: string;
   image: string;
-  demo: { url: string; user: string; password: string };
+  demo: { url: string; accounts: { label?: string; user: string; password: string }[] };
 };
 
 export type Content = {
@@ -61,7 +62,7 @@ export type Content = {
   };
   stats: { value: string; label: string }[];
   cases: CaseStudy[];
-  project: Project;
+  projects: Project[];
   experience: { when: string; role: string; company: string }[];
   skills: string[];
 };
@@ -103,12 +104,12 @@ const en: Content = {
   },
   ui: {
     mainNav: "Main",
-    nav: { work: "01 Work", project: "02 Project", experience: "03 Experience", contact: "04 Contact" },
+    nav: { work: "01 Work", project: "02 Projects", experience: "03 Experience", contact: "04 Contact" },
     switchLang: { text: "ES", href: "/es", lang: "es", label: "Ver en español" },
     readCases: "Read the case studies →",
     highlights: "Highlights",
     selectedWork: "Selected work",
-    personalProject: "Personal project",
+    personalProject: "Personal projects",
     demoLabel: "Live demo",
     demoOpen: "Open the demo →",
     userLabel: "User",
@@ -191,7 +192,9 @@ const en: Content = {
       image: "/diagrams/case-04.svg",
     },
   ],
-  project: {
+  projects: [
+  {
+    id: "eduplatform",
     tag: "Personal project",
     title: "EduPlatform: a multi-institution platform to run schools",
     summary:
@@ -203,10 +206,29 @@ const en: Content = {
     image: "/diagrams/case-05.svg",
     demo: {
       url: "https://mycollege.eduplatform-client.jafectnez.dev",
-      user: "principal@mycollege.eduplatform-client.jafectnez.dev",
-      password: "123456789",
+      accounts: [{ user: "principal@mycollege.eduplatform-client.jafectnez.dev", password: "123456789" }],
     },
   },
+  {
+    id: "products-lister",
+    tag: "Personal project",
+    title: "Products Lister: a catalog with cash and credit prices",
+    summary:
+      "A web app for a business to manage its catalog and instantly look up each product's cash and credit price. Employees can only view; admins manage everything and download a report. On a phone, scanning a barcode finds a product right away. Permissions live in the database, not just in the interface.",
+    role: "Design and full stack development (personal project)",
+    stack: "Next.js · TypeScript · Supabase (Auth and PostgreSQL) · Tailwind CSS · ZXing · Vercel",
+    outcome: "Barcode search from the phone · downloadable report · permissions verified with database tests",
+    imageLabel: "Generic illustration of the product list, barcode scan and roles",
+    image: "/diagrams/case-06.svg",
+    demo: {
+      url: "https://products-lister.jafectnez.dev",
+      accounts: [
+        { label: "Admin", user: "admin@products-lister.com", password: "asd.456" },
+        { label: "Employee", user: "empleado@products-lister.com", password: "asd.456" },
+      ],
+    },
+  },
+  ],
   experience: [
     { when: "Apr 2024 – Oct 2026", role: "Mid-Level Software Engineer", company: "Full-Stack Labs" },
     { when: "Feb 2024 – Jan 2026", role: "Full Stack Developer Consultant", company: "Abstract Development Studio S.A." },
@@ -225,12 +247,12 @@ const es: Content = {
   },
   ui: {
     mainNav: "Principal",
-    nav: { work: "01 Trabajo", project: "02 Proyecto", experience: "03 Experiencia", contact: "04 Contacto" },
+    nav: { work: "01 Trabajo", project: "02 Proyectos", experience: "03 Experiencia", contact: "04 Contacto" },
     switchLang: { text: "EN", href: "/", lang: "en", label: "View in English" },
     readCases: "Leer los casos →",
     highlights: "Destacados",
     selectedWork: "Trabajo seleccionado",
-    personalProject: "Proyecto personal",
+    personalProject: "Proyectos personales",
     demoLabel: "Demo en línea",
     demoOpen: "Abrir la demo →",
     userLabel: "Usuario",
@@ -313,7 +335,9 @@ const es: Content = {
       image: "/diagrams/case-04-es.svg",
     },
   ],
-  project: {
+  projects: [
+  {
+    id: "eduplatform",
     tag: "Proyecto personal",
     title: "EduPlatform: una plataforma multi-institución para gestionar colegios",
     summary:
@@ -325,10 +349,29 @@ const es: Content = {
     image: "/diagrams/case-05-es.svg",
     demo: {
       url: "https://micolegio.eduplatform-client.jafectnez.dev",
-      user: "director@micolegio.eduplatform-client.jafectnez.dev",
-      password: "123456789",
+      accounts: [{ user: "director@micolegio.eduplatform-client.jafectnez.dev", password: "123456789" }],
     },
   },
+  {
+    id: "products-lister",
+    tag: "Proyecto personal",
+    title: "Products Lister: catálogo con precios de contado y a crédito",
+    summary:
+      "App web para que un negocio gestione su catálogo y consulte al instante el precio de contado y a crédito de cada producto. Los empleados solo consultan; los administradores lo gestionan todo y descargan un reporte. Desde el celular se escanea el código de barras para encontrar un producto al momento. Los permisos viven en la base de datos, no solo en la interfaz.",
+    role: "Diseño y desarrollo full stack (proyecto personal)",
+    stack: "Next.js · TypeScript · Supabase (Auth y PostgreSQL) · Tailwind CSS · ZXing · Vercel",
+    outcome: "Búsqueda por código de barras desde el celular · reporte descargable · permisos verificados con pruebas en la base",
+    imageLabel: "Ilustración genérica de la lista de productos, el escaneo de código de barras y los roles",
+    image: "/diagrams/case-06-es.svg",
+    demo: {
+      url: "https://products-lister.jafectnez.dev",
+      accounts: [
+        { label: "Admin", user: "admin@products-lister.com", password: "asd.456" },
+        { label: "Empleado", user: "empleado@products-lister.com", password: "asd.456" },
+      ],
+    },
+  },
+  ],
   experience: [
     { when: "Abr 2024 – Oct 2026", role: "Ingeniero de Software Mid-Level", company: "Full-Stack Labs" },
     { when: "Feb 2024 – Ene 2026", role: "Consultor Desarrollador Full Stack", company: "Abstract Development Studio S.A." },

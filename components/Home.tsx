@@ -3,7 +3,7 @@ import Link from "next/link";
 import { content, type Lang } from "@/lib/content";
 
 export default function Home({ lang }: { lang: Lang }) {
-  const { ui, profile, stats, cases, project, experience, skills } = content[lang];
+  const { ui, profile, stats, cases, projects, experience, skills } = content[lang];
 
   return (
     <div className="wrap">
@@ -103,36 +103,48 @@ export default function Home({ lang }: { lang: Lang }) {
           <div className="section-head">
             <h2 className="display">{ui.personalProject}</h2>
           </div>
-          <article className="case">
-            <div>
-              <div className="case-tag mono">{project.tag}</div>
-              <h3>{project.title}</h3>
-              <p>{project.summary}</p>
-              <dl className="spec">
-                <dt className="mono">{ui.roleLabel}</dt>
-                <dd>{project.role}</dd>
-                <dt className="mono">{ui.stackLabel}</dt>
-                <dd>{project.stack}</dd>
-                <dt className="mono">{ui.outcomeLabel}</dt>
-                <dd>{project.outcome}</dd>
-              </dl>
-              <div className="demo">
-                <div className="demo-title mono">{ui.demoLabel}</div>
-                <dl className="spec demo-creds">
-                  <dt className="mono">{ui.userLabel}</dt>
-                  <dd className="mono">{project.demo.user}</dd>
-                  <dt className="mono">{ui.passwordLabel}</dt>
-                  <dd className="mono">{project.demo.password}</dd>
+          {projects.map((project) => (
+            <article className="case" key={project.id}>
+              <div>
+                <div className="case-tag mono">{project.tag}</div>
+                <h3>{project.title}</h3>
+                <p>{project.summary}</p>
+                <dl className="spec">
+                  <dt className="mono">{ui.roleLabel}</dt>
+                  <dd>{project.role}</dd>
+                  <dt className="mono">{ui.stackLabel}</dt>
+                  <dd>{project.stack}</dd>
+                  <dt className="mono">{ui.outcomeLabel}</dt>
+                  <dd>{project.outcome}</dd>
                 </dl>
-                <a className="btn btn-primary mono" href={project.demo.url} target="_blank" rel="noopener noreferrer" data-umami-event="demo-open" data-umami-event-lang={lang}>
-                  {ui.demoOpen}
-                </a>
+                <div className="demo">
+                  <div className="demo-title mono">{ui.demoLabel}</div>
+                  {project.demo.accounts.map((a) => (
+                    <dl className="spec demo-creds" key={a.user}>
+                      <dt className="mono">{a.label ?? ui.userLabel}</dt>
+                      <dd className="mono">{a.user}</dd>
+                      <dt className="mono">{ui.passwordLabel}</dt>
+                      <dd className="mono">{a.password}</dd>
+                    </dl>
+                  ))}
+                  <a
+                    className="btn btn-primary mono"
+                    href={project.demo.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-umami-event="demo-open"
+                    data-umami-event-project={project.id}
+                    data-umami-event-lang={lang}
+                  >
+                    {ui.demoOpen}
+                  </a>
+                </div>
               </div>
-            </div>
-            <figure className="figure mono">
-              <img src={project.image} alt={project.imageLabel} />
-            </figure>
-          </article>
+              <figure className="figure mono">
+                <img src={project.image} alt={project.imageLabel} />
+              </figure>
+            </article>
+          ))}
         </section>
 
         <section id="experience" className="section">
